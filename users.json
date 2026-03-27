@@ -1,0 +1,32 @@
+{
+    "users": {
+        "KENGNE": {
+            "password": "49ab47c3f952a87d381f5a6e2f210a18b5f969c4939656d001b67a5864dabb81",
+            "status": "Administrateur",
+            "email": "KENGNE@example.com",
+            "created_at": "2025-12-30 09:05:07",
+            "active": true
+        },
+        "MOMO": {
+            "password": "1be25c28f2e4e3c3dfe09698e910fbd467754b7fdadf8c31e16484da18a4d243",
+            "status": "Utilisateur",
+            "email": "MOMO@example.com",
+            "created_at": "2025-12-30 09:05:07",
+            "active": true
+        },
+        "TCHOUTO": {
+            "password": "482ec771487b58b8d0452482b7ce7ea333061bbea82511939201d92527158501",
+            "status": "Visiteur",
+            "email": "TCHOUTO@example.com",
+            "created_at": "2025-12-30 09:05:07",
+            "active": true
+        },
+        "ZUTCHI": {
+            "password": "ec7a503bdd55221f2d4796f803b33e2699eb08e2a42b21a552190fcc365fed78",
+            "status": "Visiteur",
+            "email": "ZUTCHI@example.com",
+            "created_at": "2025-12-30 09:05:07",
+            "active": true
+        }
+    }
+}
